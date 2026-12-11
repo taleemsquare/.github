@@ -13,7 +13,7 @@
 ### Projects
 
 **[k12-learning-tools](https://github.com/taleemsquare/k12-learning-tools)**: worksheet generator, step-by-step calculators, reading quizzes, skills checks, a K–12 curriculum map and 17 embeddable widgets. Code is MIT and content is CC BY 4.0.
-[Live demo](https://taleemsquare.github.io/k12-learning-tools/) · [npm packages](https://www.npmjs.com/org/taleemsquare)
+[Live demo](https://taleemsquare.github.io/k12-learning-tools/) · [npm packages](https://www.npmjs.com/~taleemsquare)
 
 ### Principles
 
